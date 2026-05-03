@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "date": "January 27, 1973",
+      "event": "Paris Peace Accords",
+      "description": "The Paris Peace Accords were signed, officially ending direct U.S. military involvement in Vietnam. A ceasefire was declared.",
+      "emotion": "relief, uncertainty, exhaustion, fragile hope",
+      "keywords": ["peace", "agreement", "ceasefire", "end", "hope", "treaty", "paris", "war"]
+    },
+    {
+      "date": "March 29, 1973",
+      "event": "Last U.S. Combat Troops Leave Vietnam",
+      "description": "The last U.S. combat troops withdrew from Vietnam. 58,220 Americans died. Over 300,000 were wounded. Two million Vietnamese civilians perished.",
+      "emotion": "liberation, grief, survivor's guilt, homecoming",
+      "keywords": ["soldier", "home", "return", "sacrifice", "freedom", "leave", "withdraw", "troops"]
+    },
+    {
+      "date": "April 30, 1975",
+      "event": "Fall of Saigon",
+      "description": "North Vietnamese forces captured Saigon, marking the end of the Vietnam War. Desperate evacuations from the U.S. Embassy rooftop.",
+      "emotion": "defeat, despair, chaos, abandonment",
+      "keywords": ["saigon", "fall", "evacuation", "defeat", "end", "collapse", "flee"]
+    },
+    {
+      "date": "1968–1973",
+      "event": "Anti-War Movement",
+      "description": "Massive protests erupted across America. Kent State massacre killed four students. Bob Dylan's music became an anthem of resistance and grief.",
+      "emotion": "rage, mourning, solidarity, protest, disillusionment",
+      "keywords": ["protest", "peace", "march", "student", "dylan", "movement", "resistance", "kent"]
+    },
+    {
+      "date": "1969–1972",
+      "event": "Nixon's Vietnamization Policy",
+      "description": "President Nixon promised to gradually withdraw U.S. forces while South Vietnamese troops took over. Secret bombing of Cambodia was revealed.",
+      "emotion": "betrayal, deception, cynicism, anger",
+      "keywords": ["nixon", "betrayal", "bombing", "secret", "cambodia", "policy", "government", "lie"]
+    },
+    {
+      "date": "1973",
+      "event": "POWs Return Home — Operation Homecoming",
+      "description": "591 American prisoners of war were released from North Vietnamese prisons, known as the Hanoi Hilton. Many had endured years of torture.",
+      "emotion": "trauma, reunion, shock, broken, endurance",
+      "keywords": ["prisoner", "captive", "freedom", "return", "torture", "hanoi", "prison", "reunion"]
+    },
+    {
+      "date": "1966–1973",
+      "event": "Agent Orange and Chemical Warfare",
+      "description": "The U.S. military sprayed 20 million gallons of Agent Orange across Vietnam, causing cancer and birth defects for generations.",
+      "emotion": "horror, environmental grief, generational trauma",
+      "keywords": ["poison", "land", "disease", "birth", "chemical", "forest", "jungle", "destruction"]
+    },
+    {
+      "date": "1973",
+      "event": "Veterans Return to Indifferent America",
+      "description": "Unlike WWII veterans, Vietnam veterans returned home to protests, silence, and stigma. Many struggled with PTSD with no name for it yet.",
+      "emotion": "alienation, invisibility, PTSD, loneliness, forgotten",
+      "keywords": ["veteran", "forgotten", "lonely", "home", "silence", "struggle", "invisible", "broken"]
+    },
+    {
+      "date": "August 15, 1973",
+      "event": "U.S. Bombing of Cambodia Ends",
+      "description": "Congress forced an end to U.S. bombing of Cambodia, marking the final military action of the Vietnam War era.",
+      "emotion": "exhaustion, relief, emptiness",
+      "keywords": ["bombing", "end", "congress", "final", "cambodia", "stop", "ceasefire"]
+    },
+    {
+      "date": "1973",
+      "event": "The Draft Ends — All-Volunteer Army",
+      "description": "The military draft ended, replaced by an all-volunteer force. An entire generation had lived under the shadow of forced service.",
+      "emotion": "freedom, relief, generational sigh",
+      "keywords": ["draft", "military", "volunteer", "freedom", "generation", "service", "choice"]
+    }
+  ]
+}
